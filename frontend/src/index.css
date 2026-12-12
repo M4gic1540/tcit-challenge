@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #3fa9a4;
+  --color-primary-dark: #2f8b87;
+  --color-danger: #c0392b;
+  --color-danger-soft: #fdecea;
+  --color-ink: #22292d;
+  --color-muted: #6b7378;
+  --color-line: #d6dadd;
+  --color-surface: #e9eef0;
+  --color-page: #f5f7f8;
+  --color-stripe: #fafbfb;
+}
