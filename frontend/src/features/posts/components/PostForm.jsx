@@ -28,7 +28,7 @@ export default function PostForm() {
   };
 
   return (
-    <form className="my-4 flex items-center gap-3" onSubmit={handleSubmit} aria-label="Crear post">
+    <form className="my-4 flex flex-col gap-3 sm:flex-row sm:items-center" onSubmit={handleSubmit} aria-label="Crear post">
       <Input
         name="name"
         aria-label="Nombre"

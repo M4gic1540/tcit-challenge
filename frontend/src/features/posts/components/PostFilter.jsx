@@ -20,7 +20,7 @@ export default function PostFilter() {
   };
 
   return (
-    <form className="my-4 flex items-center gap-3" onSubmit={handleSubmit} role="search">
+    <form className="my-4 flex flex-col gap-3 sm:flex-row sm:items-center" onSubmit={handleSubmit} role="search">
       <Input
         type="search"
         aria-label="Filtro de nombre"
@@ -28,7 +28,7 @@ export default function PostFilter() {
         value={text}
         onChange={(e) => setText(e.target.value)}
       />
-      <div className="flex gap-2">
+      <div className="flex gap-2 *:flex-1 sm:*:flex-none">
         {appliedFilter && (
           <Button variant="secondary" onClick={handleClear}>
             Limpiar

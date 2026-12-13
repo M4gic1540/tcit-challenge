@@ -16,14 +16,14 @@ export default function App() {
   }, [dispatch]);
 
   return (
-    <main className="mx-auto my-10 max-w-[820px] rounded-lg bg-white p-6 shadow-sm">
-      <h1 className="mb-5 text-[2rem] font-bold text-primary-dark">Posts</h1>
+    <main className="mx-auto my-4 max-w-[820px] rounded-lg bg-white p-4 sm:my-10 sm:p-6 shadow-sm">
+      <h1 className="mb-4 text-2xl sm:mb-5 sm:text-[2rem] font-bold text-primary-dark">Posts</h1>
       {error && (
         <div
           role="alert"
           className="flex items-center justify-between gap-3 rounded bg-danger-soft px-3 py-2.5 text-danger"
         >
-          <span>{error}</span>
+          <span className="min-w-0 wrap-anywhere">{error}</span>
           <Button variant="secondary" onClick={() => dispatch(errorDismissed())}>
             Cerrar
           </Button>

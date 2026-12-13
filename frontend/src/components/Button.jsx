@@ -1,4 +1,5 @@
-const base = 'cursor-pointer rounded text-sm disabled:cursor-not-allowed disabled:opacity-50';
+const base = 
+  'min-h-11 shrink-0 cursor-pointer rounded text-sm sm:min-h-0 disabled:cursor-not-allowed disabled:opacity-50';
 
 const variants = {
   primary: 'bg-primary px-4 py-2 text-white hover:enabled:bg-primary-dark',
