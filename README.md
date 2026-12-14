@@ -59,7 +59,7 @@ docker compose up --build
 
 ### Opción B: local
 
-Requisitos: Node.js 18+ y PostgreSQL.
+Requisitos: PostgreSQL y Node.js 22.22.2+, 24.15+ o 26+.
 
 1. Crear la base de datos:
 
